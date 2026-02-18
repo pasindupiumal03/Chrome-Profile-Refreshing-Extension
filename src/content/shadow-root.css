@@ -1,0 +1,6 @@
+/* Minimal shadow root styles */
+:host {
+  display: block;
+  all: initial;
+  /* Reset styles inside shadow DOM */
+}
